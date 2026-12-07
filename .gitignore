@@ -1,0 +1,17 @@
+# Keep local evidence, secrets and system files out of version control.
+.env
+.env.*
+*.key
+*.pem
+*.pfx
+*.p12
+*.evtx
+*.pcap
+*.pcapng
+*.nessus
+*.db
+*.sqlite
+private/
+evidence-private/
+.DS_Store
+Thumbs.db
